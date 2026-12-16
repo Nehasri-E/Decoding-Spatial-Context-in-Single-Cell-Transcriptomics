@@ -1,0 +1,529 @@
+dataset,cell_type,n,method,js_within,minus_scVI
+merfish,01 IT-ET Glut,28797,Random_same-type,0.10531934,0.049961366
+merfish,01 IT-ET Glut,28797,Nearest_same-type_on_tissue,0.031676084,-0.023681892
+merfish,01 IT-ET Glut,28797,PCA-HVG,0.057197433,0.0018394556
+merfish,01 IT-ET Glut,28797,scVI,0.055357974,0.0
+merfish,01 IT-ET Glut,28797,Nicheformer,0.05662243,0.0012644526
+merfish,01 IT-ET Glut,28797,scGPT,0.07890489,0.023546917
+merfish,01 IT-ET Glut,28797,scGPT-spatial,0.08858862,0.033230636
+merfish,01 IT-ET Glut,28797,CellPLM,0.07043199,0.0150740165
+merfish,01 IT-ET Glut,28797,Novae,0.049493656,-0.005864319
+merfish,01 IT-ET Glut,28797,UCE,0.07020006,0.014842081
+merfish,01 IT-ET Glut,28797,BANKSY-0.8,0.034142274,-0.021215703
+merfish,01 IT-ET Glut,28797,PCA_plus_0pct_neighbours,0.057197433,0.0018394556
+merfish,01 IT-ET Glut,28797,PCA_plus_1pct_neighbours,0.056274764,0.0009167901
+merfish,01 IT-ET Glut,28797,PCA_plus_2pct_neighbours,0.055458624,0.0001006472
+merfish,01 IT-ET Glut,28797,PCA_plus_5pct_neighbours,0.053360533,-0.001997443
+merfish,01 IT-ET Glut,28797,PCA_plus_10pct_neighbours,0.050734807,-0.0046231705
+merfish,01 IT-ET Glut,28797,PCA_plus_20pct_neighbours,0.047015056,-0.008342917
+merfish,01 IT-ET Glut,28797,PCA_plus_50pct_neighbours,0.039953638,-0.015404338
+merfish,02 NP-CT-L6b Glut,6247,Random_same-type,0.10797291,0.039667528
+merfish,02 NP-CT-L6b Glut,6247,Nearest_same-type_on_tissue,0.047967896,-0.02033747
+merfish,02 NP-CT-L6b Glut,6247,PCA-HVG,0.06927901,0.00097363815
+merfish,02 NP-CT-L6b Glut,6247,scVI,0.06830537,0.0
+merfish,02 NP-CT-L6b Glut,6247,Nicheformer,0.069885984,0.0015806129
+merfish,02 NP-CT-L6b Glut,6247,scGPT,0.08242009,0.014114722
+merfish,02 NP-CT-L6b Glut,6247,scGPT-spatial,0.09433082,0.026025454
+merfish,02 NP-CT-L6b Glut,6247,CellPLM,0.08603538,0.017729998
+merfish,02 NP-CT-L6b Glut,6247,Novae,0.059279103,-0.009026267
+merfish,02 NP-CT-L6b Glut,6247,UCE,0.08136467,0.0130593
+merfish,02 NP-CT-L6b Glut,6247,BANKSY-0.8,0.04114791,-0.02715746
+merfish,02 NP-CT-L6b Glut,6247,PCA_plus_0pct_neighbours,0.06927901,0.00097363815
+merfish,02 NP-CT-L6b Glut,6247,PCA_plus_1pct_neighbours,0.06801784,-0.00028752506
+merfish,02 NP-CT-L6b Glut,6247,PCA_plus_2pct_neighbours,0.06680378,-0.0015015875
+merfish,02 NP-CT-L6b Glut,6247,PCA_plus_5pct_neighbours,0.06373673,-0.004568642
+merfish,02 NP-CT-L6b Glut,6247,PCA_plus_10pct_neighbours,0.05969755,-0.008607818
+merfish,02 NP-CT-L6b Glut,6247,PCA_plus_20pct_neighbours,0.05435625,-0.013949121
+merfish,02 NP-CT-L6b Glut,6247,PCA_plus_50pct_neighbours,0.04594211,-0.02236326
+merfish,03 OB-CR Glut,71,Random_same-type,0.09808059,0.005575058
+merfish,03 OB-CR Glut,71,Nearest_same-type_on_tissue,0.09006138,-0.00244415
+merfish,03 OB-CR Glut,71,PCA-HVG,0.09156649,-0.0009390445
+merfish,03 OB-CR Glut,71,scVI,0.09250554,0.0
+merfish,03 OB-CR Glut,71,Nicheformer,0.09000994,-0.00249559
+merfish,03 OB-CR Glut,71,scGPT,0.09157337,-0.0009321557
+merfish,03 OB-CR Glut,71,scGPT-spatial,0.0955826,0.0030770733
+merfish,03 OB-CR Glut,71,CellPLM,0.091884494,-0.000621032
+merfish,03 OB-CR Glut,71,Novae,0.080682054,-0.011823467
+merfish,03 OB-CR Glut,71,UCE,0.092548735,4.3202035e-05
+merfish,03 OB-CR Glut,71,BANKSY-0.8,0.07690926,-0.015596274
+merfish,03 OB-CR Glut,71,PCA_plus_0pct_neighbours,0.09156649,-0.0009390445
+merfish,03 OB-CR Glut,71,PCA_plus_1pct_neighbours,0.090859085,-0.0016464441
+merfish,03 OB-CR Glut,71,PCA_plus_2pct_neighbours,0.09086646,-0.0016390531
+merfish,03 OB-CR Glut,71,PCA_plus_5pct_neighbours,0.08874546,-0.0037600591
+merfish,03 OB-CR Glut,71,PCA_plus_10pct_neighbours,0.08641315,-0.00609236
+merfish,03 OB-CR Glut,71,PCA_plus_20pct_neighbours,0.0819087,-0.0105968295
+merfish,03 OB-CR Glut,71,PCA_plus_50pct_neighbours,0.078894205,-0.013611321
+merfish,04 DG-IMN Glut,2579,Random_same-type,0.04664125,0.0077141286
+merfish,04 DG-IMN Glut,2579,Nearest_same-type_on_tissue,0.022193888,-0.016733235
+merfish,04 DG-IMN Glut,2579,PCA-HVG,0.03966614,0.00073901704
+merfish,04 DG-IMN Glut,2579,scVI,0.038927123,0.0
+merfish,04 DG-IMN Glut,2579,Nicheformer,0.038975354,4.8230882e-05
+merfish,04 DG-IMN Glut,2579,scGPT,0.042792164,0.0038650446
+merfish,04 DG-IMN Glut,2579,scGPT-spatial,0.04356276,0.0046356376
+merfish,04 DG-IMN Glut,2579,CellPLM,0.041730154,0.0028030293
+merfish,04 DG-IMN Glut,2579,Novae,0.03159548,-0.007331642
+merfish,04 DG-IMN Glut,2579,UCE,0.040953945,0.0020268254
+merfish,04 DG-IMN Glut,2579,BANKSY-0.8,0.020778336,-0.01814879
+merfish,04 DG-IMN Glut,2579,PCA_plus_0pct_neighbours,0.03966614,0.00073901704
+merfish,04 DG-IMN Glut,2579,PCA_plus_1pct_neighbours,0.03873596,-0.00019116138
+merfish,04 DG-IMN Glut,2579,PCA_plus_2pct_neighbours,0.037894223,-0.0010328974
+merfish,04 DG-IMN Glut,2579,PCA_plus_5pct_neighbours,0.036140267,-0.0027868534
+merfish,04 DG-IMN Glut,2579,PCA_plus_10pct_neighbours,0.034176037,-0.0047510834
+merfish,04 DG-IMN Glut,2579,PCA_plus_20pct_neighbours,0.031927187,-0.0069999355
+merfish,04 DG-IMN Glut,2579,PCA_plus_50pct_neighbours,0.027928637,-0.010998486
+merfish,05 OB-IMN GABA,62,Random_same-type,0.15392917,0.01646504
+merfish,05 OB-IMN GABA,62,Nearest_same-type_on_tissue,0.12256108,-0.014903066
+merfish,05 OB-IMN GABA,62,PCA-HVG,0.14370312,0.0062389844
+merfish,05 OB-IMN GABA,62,scVI,0.13746414,0.0
+merfish,05 OB-IMN GABA,62,Nicheformer,0.1387345,0.0012703778
+merfish,05 OB-IMN GABA,62,scGPT,0.14279406,0.0053299433
+merfish,05 OB-IMN GABA,62,scGPT-spatial,0.14875028,0.011286127
+merfish,05 OB-IMN GABA,62,CellPLM,0.1501869,0.012722765
+merfish,05 OB-IMN GABA,62,Novae,0.111995496,-0.025468646
+merfish,05 OB-IMN GABA,62,UCE,0.14044844,0.0029842784
+merfish,05 OB-IMN GABA,62,BANKSY-0.8,0.10165115,-0.035813
+merfish,05 OB-IMN GABA,62,PCA_plus_0pct_neighbours,0.14370312,0.0062389844
+merfish,05 OB-IMN GABA,62,PCA_plus_1pct_neighbours,0.14049534,0.0030311912
+merfish,05 OB-IMN GABA,62,PCA_plus_2pct_neighbours,0.13764417,0.00018001943
+merfish,05 OB-IMN GABA,62,PCA_plus_5pct_neighbours,0.12946504,-0.007999088
+merfish,05 OB-IMN GABA,62,PCA_plus_10pct_neighbours,0.12217931,-0.015284841
+merfish,05 OB-IMN GABA,62,PCA_plus_20pct_neighbours,0.11514575,-0.022318399
+merfish,05 OB-IMN GABA,62,PCA_plus_50pct_neighbours,0.10697376,-0.03049039
+merfish,06 CTX-CGE GABA,1606,Random_same-type,0.15498978,0.025192712
+merfish,06 CTX-CGE GABA,1606,Nearest_same-type_on_tissue,0.113717295,-0.016079763
+merfish,06 CTX-CGE GABA,1606,PCA-HVG,0.13588019,0.0060831215
+merfish,06 CTX-CGE GABA,1606,scVI,0.12979707,0.0
+merfish,06 CTX-CGE GABA,1606,Nicheformer,0.13280153,0.0030044683
+merfish,06 CTX-CGE GABA,1606,scGPT,0.1418391,0.012042054
+merfish,06 CTX-CGE GABA,1606,scGPT-spatial,0.14807312,0.018276062
+merfish,06 CTX-CGE GABA,1606,CellPLM,0.13715935,0.0073622926
+merfish,06 CTX-CGE GABA,1606,Novae,0.07898405,-0.050813004
+merfish,06 CTX-CGE GABA,1606,UCE,0.14195329,0.012156229
+merfish,06 CTX-CGE GABA,1606,BANKSY-0.8,0.060549665,-0.069247395
+merfish,06 CTX-CGE GABA,1606,PCA_plus_0pct_neighbours,0.13588019,0.0060831215
+merfish,06 CTX-CGE GABA,1606,PCA_plus_1pct_neighbours,0.13097231,0.0011752476
+merfish,06 CTX-CGE GABA,1606,PCA_plus_2pct_neighbours,0.12642305,-0.0033740303
+merfish,06 CTX-CGE GABA,1606,PCA_plus_5pct_neighbours,0.11436476,-0.015432311
+merfish,06 CTX-CGE GABA,1606,PCA_plus_10pct_neighbours,0.100657545,-0.029139513
+merfish,06 CTX-CGE GABA,1606,PCA_plus_20pct_neighbours,0.08561354,-0.044183526
+merfish,06 CTX-CGE GABA,1606,PCA_plus_50pct_neighbours,0.0698126,-0.059984457
+merfish,07 CTX-MGE GABA,3232,Random_same-type,0.14875486,0.040080693
+merfish,07 CTX-MGE GABA,3232,Nearest_same-type_on_tissue,0.09285111,-0.015823064
+merfish,07 CTX-MGE GABA,3232,PCA-HVG,0.11471133,0.006037155
+merfish,07 CTX-MGE GABA,3232,scVI,0.10867416,0.0
+merfish,07 CTX-MGE GABA,3232,Nicheformer,0.11234281,0.0036686382
+merfish,07 CTX-MGE GABA,3232,scGPT,0.12869576,0.020021597
+merfish,07 CTX-MGE GABA,3232,scGPT-spatial,0.13966618,0.030992022
+merfish,07 CTX-MGE GABA,3232,CellPLM,0.12795384,0.019279676
+merfish,07 CTX-MGE GABA,3232,Novae,0.07494351,-0.03373066
+merfish,07 CTX-MGE GABA,3232,UCE,0.12791516,0.019240996
+merfish,07 CTX-MGE GABA,3232,BANKSY-0.8,0.0545196,-0.05415457
+merfish,07 CTX-MGE GABA,3232,PCA_plus_0pct_neighbours,0.11471133,0.006037155
+merfish,07 CTX-MGE GABA,3232,PCA_plus_1pct_neighbours,0.1115275,0.0028533328
+merfish,07 CTX-MGE GABA,3232,PCA_plus_2pct_neighbours,0.10856736,-0.00010681598
+merfish,07 CTX-MGE GABA,3232,PCA_plus_5pct_neighbours,0.10090489,-0.007769284
+merfish,07 CTX-MGE GABA,3232,PCA_plus_10pct_neighbours,0.091436505,-0.01723766
+merfish,07 CTX-MGE GABA,3232,PCA_plus_20pct_neighbours,0.08008423,-0.028589947
+merfish,07 CTX-MGE GABA,3232,PCA_plus_50pct_neighbours,0.064061314,-0.044612855
+merfish,08 CNU-MGE GABA,355,Random_same-type,0.21805261,0.0883793
+merfish,08 CNU-MGE GABA,355,Nearest_same-type_on_tissue,0.13729359,0.007620271
+merfish,08 CNU-MGE GABA,355,PCA-HVG,0.13674703,0.007073714
+merfish,08 CNU-MGE GABA,355,scVI,0.12967333,0.0
+merfish,08 CNU-MGE GABA,355,Nicheformer,0.12770864,-0.001964667
+merfish,08 CNU-MGE GABA,355,scGPT,0.15851161,0.028838284
+merfish,08 CNU-MGE GABA,355,scGPT-spatial,0.19667651,0.06700318
+merfish,08 CNU-MGE GABA,355,CellPLM,0.15367219,0.023998879
+merfish,08 CNU-MGE GABA,355,Novae,0.08949556,-0.040177774
+merfish,08 CNU-MGE GABA,355,UCE,0.16254115,0.032867815
+merfish,08 CNU-MGE GABA,355,BANKSY-0.8,0.08128711,-0.048386224
+merfish,08 CNU-MGE GABA,355,PCA_plus_0pct_neighbours,0.13674703,0.007073714
+merfish,08 CNU-MGE GABA,355,PCA_plus_1pct_neighbours,0.13417684,0.0045035006
+merfish,08 CNU-MGE GABA,355,PCA_plus_2pct_neighbours,0.13177183,0.0020985082
+merfish,08 CNU-MGE GABA,355,PCA_plus_5pct_neighbours,0.12539008,-0.0042832517
+merfish,08 CNU-MGE GABA,355,PCA_plus_10pct_neighbours,0.11689197,-0.012781356
+merfish,08 CNU-MGE GABA,355,PCA_plus_20pct_neighbours,0.10544685,-0.024226476
+merfish,08 CNU-MGE GABA,355,PCA_plus_50pct_neighbours,0.08832171,-0.041351616
+merfish,09 CNU-LGE GABA,5983,Random_same-type,0.08243747,0.02050053
+merfish,09 CNU-LGE GABA,5983,Nearest_same-type_on_tissue,0.031227563,-0.03070938
+merfish,09 CNU-LGE GABA,5983,PCA-HVG,0.06381068,0.0018737362
+merfish,09 CNU-LGE GABA,5983,scVI,0.06193695,0.0
+merfish,09 CNU-LGE GABA,5983,Nicheformer,0.062762864,0.0008259198
+merfish,09 CNU-LGE GABA,5983,scGPT,0.07011863,0.008181686
+merfish,09 CNU-LGE GABA,5983,scGPT-spatial,0.07302469,0.011087745
+merfish,09 CNU-LGE GABA,5983,CellPLM,0.068462975,0.0065260297
+merfish,09 CNU-LGE GABA,5983,Novae,0.04264362,-0.019293323
+merfish,09 CNU-LGE GABA,5983,UCE,0.0687649,0.0068279575
+merfish,09 CNU-LGE GABA,5983,BANKSY-0.8,0.03216914,-0.029767804
+merfish,09 CNU-LGE GABA,5983,PCA_plus_0pct_neighbours,0.06381068,0.0018737362
+merfish,09 CNU-LGE GABA,5983,PCA_plus_1pct_neighbours,0.06172869,-0.00020825362
+merfish,09 CNU-LGE GABA,5983,PCA_plus_2pct_neighbours,0.060091887,-0.0018450603
+merfish,09 CNU-LGE GABA,5983,PCA_plus_5pct_neighbours,0.056190334,-0.005746614
+merfish,09 CNU-LGE GABA,5983,PCA_plus_10pct_neighbours,0.05212021,-0.009816738
+merfish,09 CNU-LGE GABA,5983,PCA_plus_20pct_neighbours,0.04705765,-0.014879296
+merfish,09 CNU-LGE GABA,5983,PCA_plus_50pct_neighbours,0.039780352,-0.022156592
+merfish,11 CNU-HYa GABA,476,Random_same-type,0.1612524,0.0633861
+merfish,11 CNU-HYa GABA,476,Nearest_same-type_on_tissue,0.06404654,-0.03381976
+merfish,11 CNU-HYa GABA,476,PCA-HVG,0.09385212,-0.00401418
+merfish,11 CNU-HYa GABA,476,scVI,0.09786629,0.0
+merfish,11 CNU-HYa GABA,476,Nicheformer,0.10292333,0.0050570406
+merfish,11 CNU-HYa GABA,476,scGPT,0.13111795,0.033251647
+merfish,11 CNU-HYa GABA,476,scGPT-spatial,0.14365616,0.04578986
+merfish,11 CNU-HYa GABA,476,CellPLM,0.11955707,0.021690767
+merfish,11 CNU-HYa GABA,476,Novae,0.08248837,-0.01537793
+merfish,11 CNU-HYa GABA,476,UCE,0.12226062,0.024394328
+merfish,11 CNU-HYa GABA,476,BANKSY-0.8,0.0627595,-0.035106786
+merfish,11 CNU-HYa GABA,476,PCA_plus_0pct_neighbours,0.09385212,-0.00401418
+merfish,11 CNU-HYa GABA,476,PCA_plus_1pct_neighbours,0.09252749,-0.005338804
+merfish,11 CNU-HYa GABA,476,PCA_plus_2pct_neighbours,0.09132035,-0.0065459465
+merfish,11 CNU-HYa GABA,476,PCA_plus_5pct_neighbours,0.088587865,-0.009278433
+merfish,11 CNU-HYa GABA,476,PCA_plus_10pct_neighbours,0.084497675,-0.013368621
+merfish,11 CNU-HYa GABA,476,PCA_plus_20pct_neighbours,0.077696405,-0.020169891
+merfish,11 CNU-HYa GABA,476,PCA_plus_50pct_neighbours,0.065854624,-0.032011677
+merfish,13 CNU-HYa Glut,310,Random_same-type,0.17577706,0.04642821
+merfish,13 CNU-HYa Glut,310,Nearest_same-type_on_tissue,0.1043321,-0.02501679
+merfish,13 CNU-HYa Glut,310,PCA-HVG,0.12908268,-0.0002662049
+merfish,13 CNU-HYa Glut,310,scVI,0.12934887,0.0
+merfish,13 CNU-HYa Glut,310,Nicheformer,0.12688352,-0.0024653545
+merfish,13 CNU-HYa Glut,310,scGPT,0.14414392,0.014795045
+merfish,13 CNU-HYa Glut,310,scGPT-spatial,0.15102686,0.021678003
+merfish,13 CNU-HYa Glut,310,CellPLM,0.13658756,0.0072386893
+merfish,13 CNU-HYa Glut,310,Novae,0.094106354,-0.035242524
+merfish,13 CNU-HYa Glut,310,UCE,0.13521259,0.005863703
+merfish,13 CNU-HYa Glut,310,BANKSY-0.8,0.083743274,-0.0456056
+merfish,13 CNU-HYa Glut,310,PCA_plus_0pct_neighbours,0.12908268,-0.0002662049
+merfish,13 CNU-HYa Glut,310,PCA_plus_1pct_neighbours,0.1278877,-0.0014611674
+merfish,13 CNU-HYa Glut,310,PCA_plus_2pct_neighbours,0.12673233,-0.0026165384
+merfish,13 CNU-HYa Glut,310,PCA_plus_5pct_neighbours,0.12285478,-0.006494096
+merfish,13 CNU-HYa Glut,310,PCA_plus_10pct_neighbours,0.11629076,-0.01305811
+merfish,13 CNU-HYa Glut,310,PCA_plus_20pct_neighbours,0.10677921,-0.022569664
+merfish,13 CNU-HYa Glut,310,PCA_plus_50pct_neighbours,0.09099849,-0.03835038
+merfish,24 MY Glut,335,Random_same-type,0.10114639,0.024788737
+merfish,24 MY Glut,335,Nearest_same-type_on_tissue,0.059196346,-0.017161308
+merfish,24 MY Glut,335,PCA-HVG,0.081510305,0.005152646
+merfish,24 MY Glut,335,scVI,0.076357655,0.0
+merfish,24 MY Glut,335,Nicheformer,0.07993451,0.003576848
+merfish,24 MY Glut,335,scGPT,0.08346731,0.007109655
+merfish,24 MY Glut,335,scGPT-spatial,0.09709452,0.020736856
+merfish,24 MY Glut,335,CellPLM,0.084662415,0.008304754
+merfish,24 MY Glut,335,Novae,0.06934876,-0.0070088943
+merfish,24 MY Glut,335,UCE,0.090516366,0.014158712
+merfish,24 MY Glut,335,BANKSY-0.8,0.050047167,-0.026310489
+merfish,24 MY Glut,335,PCA_plus_0pct_neighbours,0.081510305,0.005152646
+merfish,24 MY Glut,335,PCA_plus_1pct_neighbours,0.08003759,0.003679926
+merfish,24 MY Glut,335,PCA_plus_2pct_neighbours,0.07864981,0.002292155
+merfish,24 MY Glut,335,PCA_plus_5pct_neighbours,0.07458179,-0.0017758769
+merfish,24 MY Glut,335,PCA_plus_10pct_neighbours,0.06947048,-0.006887179
+merfish,24 MY Glut,335,PCA_plus_20pct_neighbours,0.062388018,-0.01396964
+merfish,24 MY Glut,335,PCA_plus_50pct_neighbours,0.05211176,-0.024245892
+merfish,27 MY GABA,80,Random_same-type,0.058205307,0.0008681452
+merfish,27 MY GABA,80,Nearest_same-type_on_tissue,0.050753485,-0.0065836743
+merfish,27 MY GABA,80,PCA-HVG,0.05637405,-0.0009631113
+merfish,27 MY GABA,80,scVI,0.057337157,0.0
+merfish,27 MY GABA,80,Nicheformer,0.05647751,-0.0008596483
+merfish,27 MY GABA,80,scGPT,0.055500053,-0.0018371048
+merfish,27 MY GABA,80,scGPT-spatial,0.057738304,0.00040113804
+merfish,27 MY GABA,80,CellPLM,0.056592263,-0.0007448994
+merfish,27 MY GABA,80,Novae,0.0521845,-0.005152664
+merfish,27 MY GABA,80,UCE,0.05660645,-0.0007307087
+merfish,27 MY GABA,80,BANKSY-0.8,0.042474963,-0.014862193
+merfish,27 MY GABA,80,PCA_plus_0pct_neighbours,0.05637405,-0.0009631113
+merfish,27 MY GABA,80,PCA_plus_1pct_neighbours,0.05614811,-0.0011890471
+merfish,27 MY GABA,80,PCA_plus_2pct_neighbours,0.055930715,-0.0014064458
+merfish,27 MY GABA,80,PCA_plus_5pct_neighbours,0.05521539,-0.0021217694
+merfish,27 MY GABA,80,PCA_plus_10pct_neighbours,0.054100223,-0.0032369415
+merfish,27 MY GABA,80,PCA_plus_20pct_neighbours,0.05128321,-0.0060539497
+merfish,27 MY GABA,80,PCA_plus_50pct_neighbours,0.04462007,-0.012717091
+merfish,28 CB GABA,5275,Random_same-type,0.14006512,0.06373503
+merfish,28 CB GABA,5275,Nearest_same-type_on_tissue,0.06456292,-0.011767178
+merfish,28 CB GABA,5275,PCA-HVG,0.08591454,0.009584446
+merfish,28 CB GABA,5275,scVI,0.076330096,0.0
+merfish,28 CB GABA,5275,Nicheformer,0.078418955,0.0020888667
+merfish,28 CB GABA,5275,scGPT,0.09473615,0.018406069
+merfish,28 CB GABA,5275,scGPT-spatial,0.113698,0.037367918
+merfish,28 CB GABA,5275,CellPLM,0.090397336,0.014067249
+merfish,28 CB GABA,5275,Novae,0.059825186,-0.016504904
+merfish,28 CB GABA,5275,UCE,0.09453829,0.018208189
+merfish,28 CB GABA,5275,BANKSY-0.8,0.031559974,-0.044770114
+merfish,28 CB GABA,5275,PCA_plus_0pct_neighbours,0.08591454,0.009584446
+merfish,28 CB GABA,5275,PCA_plus_1pct_neighbours,0.0776577,0.0013276112
+merfish,28 CB GABA,5275,PCA_plus_2pct_neighbours,0.07153057,-0.0047995136
+merfish,28 CB GABA,5275,PCA_plus_5pct_neighbours,0.06118453,-0.0151455635
+merfish,28 CB GABA,5275,PCA_plus_10pct_neighbours,0.05311255,-0.023217542
+merfish,28 CB GABA,5275,PCA_plus_20pct_neighbours,0.045972608,-0.03035748
+merfish,28 CB GABA,5275,PCA_plus_50pct_neighbours,0.038250998,-0.03807909
+merfish,29 CB Glut,42557,Random_same-type,0.060792193,0.025632063
+merfish,29 CB Glut,42557,Nearest_same-type_on_tissue,0.016971791,-0.018188342
+merfish,29 CB Glut,42557,PCA-HVG,0.036136076,0.00097594433
+merfish,29 CB Glut,42557,scVI,0.035160135,0.0
+merfish,29 CB Glut,42557,Nicheformer,0.034941435,-0.0002186963
+merfish,29 CB Glut,42557,scGPT,0.04470859,0.009548459
+merfish,29 CB Glut,42557,scGPT-spatial,0.052785788,0.017625658
+merfish,29 CB Glut,42557,CellPLM,0.047984,0.0128238695
+merfish,29 CB Glut,42557,Novae,0.024794526,-0.010365607
+merfish,29 CB Glut,42557,UCE,0.04430967,0.009149536
+merfish,29 CB Glut,42557,BANKSY-0.8,0.012715849,-0.022444284
+merfish,29 CB Glut,42557,PCA_plus_0pct_neighbours,0.03613605,0.00097591785
+merfish,29 CB Glut,42557,PCA_plus_1pct_neighbours,0.033312693,-0.0018474397
+merfish,29 CB Glut,42557,PCA_plus_2pct_neighbours,0.031236444,-0.003923691
+merfish,29 CB Glut,42557,PCA_plus_5pct_neighbours,0.027658336,-0.007501798
+merfish,29 CB Glut,42557,PCA_plus_10pct_neighbours,0.024896266,-0.010263867
+merfish,29 CB Glut,42557,PCA_plus_20pct_neighbours,0.022220287,-0.012939844
+merfish,29 CB Glut,42557,PCA_plus_50pct_neighbours,0.018424844,-0.016735287
+merfish,30 Astro-Epen,19157,Random_same-type,0.3113016,0.19787867
+merfish,30 Astro-Epen,19157,Nearest_same-type_on_tissue,0.06563144,-0.047791477
+merfish,30 Astro-Epen,19157,PCA-HVG,0.12857199,0.015149069
+merfish,30 Astro-Epen,19157,scVI,0.113422915,0.0
+merfish,30 Astro-Epen,19157,Nicheformer,0.12401193,0.010589013
+merfish,30 Astro-Epen,19157,scGPT,0.17456946,0.06114654
+merfish,30 Astro-Epen,19157,scGPT-spatial,0.21402174,0.10059881
+merfish,30 Astro-Epen,19157,CellPLM,0.17141955,0.05799662
+merfish,30 Astro-Epen,19157,Novae,0.06730754,-0.04611538
+merfish,30 Astro-Epen,19157,UCE,0.17324772,0.059824828
+merfish,30 Astro-Epen,19157,BANKSY-0.8,0.041215066,-0.07220785
+merfish,30 Astro-Epen,19157,PCA_plus_0pct_neighbours,0.12857199,0.015149069
+merfish,30 Astro-Epen,19157,PCA_plus_1pct_neighbours,0.11043915,-0.002983768
+merfish,30 Astro-Epen,19157,PCA_plus_2pct_neighbours,0.09721104,-0.016211871
+merfish,30 Astro-Epen,19157,PCA_plus_5pct_neighbours,0.07509629,-0.038326625
+merfish,30 Astro-Epen,19157,PCA_plus_10pct_neighbours,0.061327647,-0.052095268
+merfish,30 Astro-Epen,19157,PCA_plus_20pct_neighbours,0.05214851,-0.0612744
+merfish,30 Astro-Epen,19157,PCA_plus_50pct_neighbours,0.04437722,-0.0690457
+merfish,31 OPC-Oligo,18272,Random_same-type,0.27582678,0.11953816
+merfish,31 OPC-Oligo,18272,Nearest_same-type_on_tissue,0.060203284,-0.096085355
+merfish,31 OPC-Oligo,18272,PCA-HVG,0.17586182,0.019573182
+merfish,31 OPC-Oligo,18272,scVI,0.15628864,0.0
+merfish,31 OPC-Oligo,18272,Nicheformer,0.15619859,-9.004957e-05
+merfish,31 OPC-Oligo,18272,scGPT,0.20907101,0.05278236
+merfish,31 OPC-Oligo,18272,scGPT-spatial,0.21681868,0.060530048
+merfish,31 OPC-Oligo,18272,CellPLM,0.20084003,0.044551387
+merfish,31 OPC-Oligo,18272,Novae,0.0663991,-0.089889556
+merfish,31 OPC-Oligo,18272,UCE,0.19781686,0.04152822
+merfish,31 OPC-Oligo,18272,BANKSY-0.8,0.03982213,-0.116466515
+merfish,31 OPC-Oligo,18272,PCA_plus_0pct_neighbours,0.17586182,0.019573182
+merfish,31 OPC-Oligo,18272,PCA_plus_1pct_neighbours,0.14657256,-0.009716099
+merfish,31 OPC-Oligo,18272,PCA_plus_2pct_neighbours,0.12631929,-0.029969357
+merfish,31 OPC-Oligo,18272,PCA_plus_5pct_neighbours,0.095164806,-0.061123837
+merfish,31 OPC-Oligo,18272,PCA_plus_10pct_neighbours,0.0753855,-0.08090314
+merfish,31 OPC-Oligo,18272,PCA_plus_20pct_neighbours,0.060697164,-0.095591486
+merfish,31 OPC-Oligo,18272,PCA_plus_50pct_neighbours,0.048035562,-0.10825308
+merfish,33 Vascular,20799,Random_same-type,0.29516342,0.11965594
+merfish,33 Vascular,20799,Nearest_same-type_on_tissue,0.06614584,-0.109361656
+merfish,33 Vascular,20799,PCA-HVG,0.200616,0.025108524
+merfish,33 Vascular,20799,scVI,0.1755075,0.0
+merfish,33 Vascular,20799,Nicheformer,0.18097669,0.0054692067
+merfish,33 Vascular,20799,scGPT,0.24010135,0.06459389
+merfish,33 Vascular,20799,scGPT-spatial,0.24733101,0.07182353
+merfish,33 Vascular,20799,CellPLM,0.22759686,0.052089367
+merfish,33 Vascular,20799,Novae,0.06939908,-0.106108405
+merfish,33 Vascular,20799,UCE,0.23207128,0.056563795
+merfish,33 Vascular,20799,BANKSY-0.8,0.04209864,-0.13340884
+merfish,33 Vascular,20799,PCA_plus_0pct_neighbours,0.200616,0.025108524
+merfish,33 Vascular,20799,PCA_plus_1pct_neighbours,0.1690875,-0.006419989
+merfish,33 Vascular,20799,PCA_plus_2pct_neighbours,0.1465804,-0.028927075
+merfish,33 Vascular,20799,PCA_plus_5pct_neighbours,0.11049357,-0.06501391
+merfish,33 Vascular,20799,PCA_plus_10pct_neighbours,0.08715816,-0.08834933
+merfish,33 Vascular,20799,PCA_plus_20pct_neighbours,0.06963353,-0.10587395
+merfish,33 Vascular,20799,PCA_plus_50pct_neighbours,0.053546112,-0.12196137
+merfish,34 Immune,6174,Random_same-type,0.2564962,0.09719015
+merfish,34 Immune,6174,Nearest_same-type_on_tissue,0.1080034,-0.05130262
+merfish,34 Immune,6174,PCA-HVG,0.1707216,0.011415587
+merfish,34 Immune,6174,scVI,0.15930602,0.0
+merfish,34 Immune,6174,Nicheformer,0.16030782,0.0010018056
+merfish,34 Immune,6174,scGPT,0.21930626,0.06000024
+merfish,34 Immune,6174,scGPT-spatial,0.21947803,0.060172014
+merfish,34 Immune,6174,CellPLM,0.20005214,0.04074612
+merfish,34 Immune,6174,Novae,0.081585325,-0.07772069
+merfish,34 Immune,6174,UCE,0.20492129,0.04561528
+merfish,34 Immune,6174,BANKSY-0.8,0.055353913,-0.1039521
+merfish,34 Immune,6174,PCA_plus_0pct_neighbours,0.1707216,0.011415587
+merfish,34 Immune,6174,PCA_plus_1pct_neighbours,0.15193073,-0.007375279
+merfish,34 Immune,6174,PCA_plus_2pct_neighbours,0.13713947,-0.022166546
+merfish,34 Immune,6174,PCA_plus_5pct_neighbours,0.10903714,-0.05026889
+merfish,34 Immune,6174,PCA_plus_10pct_neighbours,0.08756966,-0.07173636
+merfish,34 Immune,6174,PCA_plus_20pct_neighbours,0.071182184,-0.08812383
+merfish,34 Immune,6174,PCA_plus_50pct_neighbours,0.058605894,-0.100700125
+xenium,Cancer_Assoc_Fibroblast,31486,Random_same-type,0.17314203,0.08063756
+xenium,Cancer_Assoc_Fibroblast,31486,Nearest_same-type_on_tissue,0.05205286,-0.040451612
+xenium,Cancer_Assoc_Fibroblast,31486,PCA-HVG,0.098612264,0.006107792
+xenium,Cancer_Assoc_Fibroblast,31486,scVI,0.09250447,0.0
+xenium,Cancer_Assoc_Fibroblast,31486,scGPT,0.114376724,0.021872258
+xenium,Cancer_Assoc_Fibroblast,31486,scGPT-spatial,0.116353184,0.023848714
+xenium,Cancer_Assoc_Fibroblast,31486,Nicheformer,0.105801344,0.013296873
+xenium,Cancer_Assoc_Fibroblast,31486,UCE,0.108575836,0.016071364
+xenium,Cancer_Assoc_Fibroblast,31486,BANKSY-0.8,0.031505838,-0.060998634
+xenium,Cancer_Assoc_Fibroblast,31486,PCA_plus_0pct_neighbours,0.098612264,0.006107792
+xenium,Cancer_Assoc_Fibroblast,31486,PCA_plus_1pct_neighbours,0.09519255,0.002688083
+xenium,Cancer_Assoc_Fibroblast,31486,PCA_plus_2pct_neighbours,0.09202685,-0.00047761717
+xenium,Cancer_Assoc_Fibroblast,31486,PCA_plus_5pct_neighbours,0.08359234,-0.008912126
+xenium,Cancer_Assoc_Fibroblast,31486,PCA_plus_10pct_neighbours,0.07301081,-0.01949366
+xenium,Cancer_Assoc_Fibroblast,31486,PCA_plus_20pct_neighbours,0.059653535,-0.032850932
+xenium,Cancer_Assoc_Fibroblast,31486,PCA_plus_50pct_neighbours,0.042830955,-0.049673513
+xenium,Endothelial,12438,Random_same-type,0.17802696,0.067985065
+xenium,Endothelial,12438,Nearest_same-type_on_tissue,0.0710251,-0.039016776
+xenium,Endothelial,12438,PCA-HVG,0.11579635,0.005754464
+xenium,Endothelial,12438,scVI,0.11004188,0.0
+xenium,Endothelial,12438,scGPT,0.13650297,0.026461085
+xenium,Endothelial,12438,scGPT-spatial,0.13594487,0.025902998
+xenium,Endothelial,12438,Nicheformer,0.1272076,0.017165728
+xenium,Endothelial,12438,UCE,0.12591183,0.015869943
+xenium,Endothelial,12438,BANKSY-0.8,0.03466472,-0.07537716
+xenium,Endothelial,12438,PCA_plus_0pct_neighbours,0.11579635,0.005754464
+xenium,Endothelial,12438,PCA_plus_1pct_neighbours,0.11160736,0.0015654765
+xenium,Endothelial,12438,PCA_plus_2pct_neighbours,0.10770162,-0.002340261
+xenium,Endothelial,12438,PCA_plus_5pct_neighbours,0.096991666,-0.013050213
+xenium,Endothelial,12438,PCA_plus_10pct_neighbours,0.08331154,-0.026730344
+xenium,Endothelial,12438,PCA_plus_20pct_neighbours,0.06603598,-0.04400591
+xenium,Endothelial,12438,PCA_plus_50pct_neighbours,0.04571548,-0.0643264
+xenium,Epithelial_Normal,64790,Random_same-type,0.09403693,0.032015223
+xenium,Epithelial_Normal,64790,Nearest_same-type_on_tissue,0.027836647,-0.034185056
+xenium,Epithelial_Normal,64790,PCA-HVG,0.06438334,0.0023616366
+xenium,Epithelial_Normal,64790,scVI,0.06202171,0.0
+xenium,Epithelial_Normal,64790,scGPT,0.072074145,0.010052443
+xenium,Epithelial_Normal,64790,scGPT-spatial,0.073777184,0.011755479
+xenium,Epithelial_Normal,64790,Nicheformer,0.06904697,0.007025258
+xenium,Epithelial_Normal,64790,UCE,0.06796948,0.0059477775
+xenium,Epithelial_Normal,64790,BANKSY-0.8,0.01987107,-0.04215064
+xenium,Epithelial_Normal,64790,PCA_plus_0pct_neighbours,0.06438334,0.0023616366
+xenium,Epithelial_Normal,64790,PCA_plus_1pct_neighbours,0.06195356,-6.814769e-05
+xenium,Epithelial_Normal,64790,PCA_plus_2pct_neighbours,0.059795372,-0.0022263355
+xenium,Epithelial_Normal,64790,PCA_plus_5pct_neighbours,0.05463795,-0.007383756
+xenium,Epithelial_Normal,64790,PCA_plus_10pct_neighbours,0.04868533,-0.013336377
+xenium,Epithelial_Normal,64790,PCA_plus_20pct_neighbours,0.04159927,-0.020422433
+xenium,Epithelial_Normal,64790,PCA_plus_50pct_neighbours,0.032350063,-0.029671643
+xenium,Myeloid_Macrophage,15934,Random_same-type,0.19993974,0.08921786
+xenium,Myeloid_Macrophage,15934,Nearest_same-type_on_tissue,0.07510569,-0.035616204
+xenium,Myeloid_Macrophage,15934,PCA-HVG,0.11437544,0.0036535526
+xenium,Myeloid_Macrophage,15934,scVI,0.110721886,0.0
+xenium,Myeloid_Macrophage,15934,scGPT,0.13984701,0.029125111
+xenium,Myeloid_Macrophage,15934,scGPT-spatial,0.13966274,0.028940856
+xenium,Myeloid_Macrophage,15934,Nicheformer,0.12230566,0.011583768
+xenium,Myeloid_Macrophage,15934,UCE,0.12623025,0.015508354
+xenium,Myeloid_Macrophage,15934,BANKSY-0.8,0.03594176,-0.07478012
+xenium,Myeloid_Macrophage,15934,PCA_plus_0pct_neighbours,0.11437544,0.0036535526
+xenium,Myeloid_Macrophage,15934,PCA_plus_1pct_neighbours,0.10969005,-0.0010318382
+xenium,Myeloid_Macrophage,15934,PCA_plus_2pct_neighbours,0.10533493,-0.00538697
+xenium,Myeloid_Macrophage,15934,PCA_plus_5pct_neighbours,0.0943082,-0.016413696
+xenium,Myeloid_Macrophage,15934,PCA_plus_10pct_neighbours,0.08111352,-0.029608378
+xenium,Myeloid_Macrophage,15934,PCA_plus_20pct_neighbours,0.065527886,-0.045194007
+xenium,Myeloid_Macrophage,15934,PCA_plus_50pct_neighbours,0.047042936,-0.06367896
+xenium,Plasma_Cell,4543,Random_same-type,0.13751034,0.029510068
+xenium,Plasma_Cell,4543,Nearest_same-type_on_tissue,0.079249516,-0.028750766
+xenium,Plasma_Cell,4543,PCA-HVG,0.10989772,0.0018974277
+xenium,Plasma_Cell,4543,scVI,0.10800028,0.0
+xenium,Plasma_Cell,4543,scGPT,0.11996815,0.011967871
+xenium,Plasma_Cell,4543,scGPT-spatial,0.11674307,0.008742795
+xenium,Plasma_Cell,4543,Nicheformer,0.10997698,0.0019766903
+xenium,Plasma_Cell,4543,UCE,0.11560067,0.0076003936
+xenium,Plasma_Cell,4543,BANKSY-0.8,0.041766763,-0.066233516
+xenium,Plasma_Cell,4543,PCA_plus_0pct_neighbours,0.10989772,0.0018974277
+xenium,Plasma_Cell,4543,PCA_plus_1pct_neighbours,0.10686647,-0.0011338072
+xenium,Plasma_Cell,4543,PCA_plus_2pct_neighbours,0.103823416,-0.0041768695
+xenium,Plasma_Cell,4543,PCA_plus_5pct_neighbours,0.095585525,-0.0124147525
+xenium,Plasma_Cell,4543,PCA_plus_10pct_neighbours,0.0849038,-0.023096481
+xenium,Plasma_Cell,4543,PCA_plus_20pct_neighbours,0.06982728,-0.038173
+xenium,Plasma_Cell,4543,PCA_plus_50pct_neighbours,0.049900375,-0.058099907
+xenium,T_Cell,34884,Random_same-type,0.16297832,0.060836732
+xenium,T_Cell,34884,Nearest_same-type_on_tissue,0.04340624,-0.05873536
+xenium,T_Cell,34884,PCA-HVG,0.10484115,0.0026995537
+xenium,T_Cell,34884,scVI,0.1021416,0.0
+xenium,T_Cell,34884,scGPT,0.11781662,0.01567502
+xenium,T_Cell,34884,scGPT-spatial,0.119164154,0.017022563
+xenium,T_Cell,34884,Nicheformer,0.10581826,0.0036766597
+xenium,T_Cell,34884,UCE,0.112746425,0.01060483
+xenium,T_Cell,34884,BANKSY-0.8,0.029898386,-0.07224321
+xenium,T_Cell,34884,PCA_plus_0pct_neighbours,0.10484115,0.0026995537
+xenium,T_Cell,34884,PCA_plus_1pct_neighbours,0.10106438,-0.0010772137
+xenium,T_Cell,34884,PCA_plus_2pct_neighbours,0.09757618,-0.004565414
+xenium,T_Cell,34884,PCA_plus_5pct_neighbours,0.08864845,-0.013493147
+xenium,T_Cell,34884,PCA_plus_10pct_neighbours,0.07754543,-0.024596164
+xenium,T_Cell,34884,PCA_plus_20pct_neighbours,0.06370338,-0.038438216
+xenium,T_Cell,34884,PCA_plus_50pct_neighbours,0.045034602,-0.057106994
+cosmx,Immune_Low,2978,Random_same-type,0.15587695,0.011906499
+cosmx,Immune_Low,2978,Nearest_same-type_on_tissue,0.085277505,-0.058692947
+cosmx,Immune_Low,2978,PCA-HVG,0.14670928,0.0027388278
+cosmx,Immune_Low,2978,scVI,0.14397044,0.0
+cosmx,Immune_Low,2978,scGPT,0.1496512,0.00568075
+cosmx,Immune_Low,2978,Nicheformer,0.14750105,0.0035306062
+cosmx,Immune_Low,2978,UCE,0.14872281,0.0047523524
+cosmx,Immune_Low,2978,BANKSY-0.8,0.09378451,-0.05018594
+cosmx,Immune_Low,2978,PCA_plus_0pct_neighbours,0.14670928,0.0027388278
+cosmx,Immune_Low,2978,PCA_plus_1pct_neighbours,0.14493015,0.0009597074
+cosmx,Immune_Low,2978,PCA_plus_2pct_neighbours,0.143518,-0.00045245545
+cosmx,Immune_Low,2978,PCA_plus_5pct_neighbours,0.14052974,-0.0034407103
+cosmx,Immune_Low,2978,PCA_plus_10pct_neighbours,0.13660388,-0.0073665828
+cosmx,Immune_Low,2978,PCA_plus_20pct_neighbours,0.13036133,-0.013609108
+cosmx,Immune_Low,2978,PCA_plus_50pct_neighbours,0.118349545,-0.025620911
+cosmx,Immune_Other,2542,Random_same-type,0.15459205,0.011309415
+cosmx,Immune_Other,2542,Nearest_same-type_on_tissue,0.081026964,-0.062255662
+cosmx,Immune_Other,2542,PCA-HVG,0.14334856,6.592812e-05
+cosmx,Immune_Other,2542,scVI,0.14328262,0.0
+cosmx,Immune_Other,2542,scGPT,0.14912531,0.0058426815
+cosmx,Immune_Other,2542,Nicheformer,0.14687313,0.003590499
+cosmx,Immune_Other,2542,UCE,0.14798495,0.0047023273
+cosmx,Immune_Other,2542,BANKSY-0.8,0.09336859,-0.04991404
+cosmx,Immune_Other,2542,PCA_plus_0pct_neighbours,0.14334856,6.592812e-05
+cosmx,Immune_Other,2542,PCA_plus_1pct_neighbours,0.14273494,-0.0005476883
+cosmx,Immune_Other,2542,PCA_plus_2pct_neighbours,0.142154,-0.0011286398
+cosmx,Immune_Other,2542,PCA_plus_5pct_neighbours,0.14039116,-0.002891473
+cosmx,Immune_Other,2542,PCA_plus_10pct_neighbours,0.1376955,-0.0055871173
+cosmx,Immune_Other,2542,PCA_plus_20pct_neighbours,0.1333634,-0.009919224
+cosmx,Immune_Other,2542,PCA_plus_50pct_neighbours,0.12274912,-0.0205335
+cosmx,Stromal_Other,2595,Random_same-type,0.14386335,0.0116642285
+cosmx,Stromal_Other,2595,Nearest_same-type_on_tissue,0.081491865,-0.050707262
+cosmx,Stromal_Other,2595,PCA-HVG,0.13294388,0.0007447556
+cosmx,Stromal_Other,2595,scVI,0.13219912,0.0
+cosmx,Stromal_Other,2595,scGPT,0.13865659,0.0064574727
+cosmx,Stromal_Other,2595,Nicheformer,0.13839538,0.0061962605
+cosmx,Stromal_Other,2595,UCE,0.13631387,0.0041147512
+cosmx,Stromal_Other,2595,BANKSY-0.8,0.08617505,-0.046024084
+cosmx,Stromal_Other,2595,PCA_plus_0pct_neighbours,0.13294388,0.0007447556
+cosmx,Stromal_Other,2595,PCA_plus_1pct_neighbours,0.13196003,-0.00023908881
+cosmx,Stromal_Other,2595,PCA_plus_2pct_neighbours,0.13098067,-0.0012184617
+cosmx,Stromal_Other,2595,PCA_plus_5pct_neighbours,0.12833913,-0.0038600017
+cosmx,Stromal_Other,2595,PCA_plus_10pct_neighbours,0.124831975,-0.007367149
+cosmx,Stromal_Other,2595,PCA_plus_20pct_neighbours,0.11928026,-0.012918875
+cosmx,Stromal_Other,2595,PCA_plus_50pct_neighbours,0.10559903,-0.02660009
+cosmx,T_Cell,5880,Random_same-type,0.1565332,0.01421312
+cosmx,T_Cell,5880,Nearest_same-type_on_tissue,0.05677467,-0.0855454
+cosmx,T_Cell,5880,PCA-HVG,0.14229377,-2.6300935e-05
+cosmx,T_Cell,5880,scVI,0.14232008,0.0
+cosmx,T_Cell,5880,scGPT,0.1476187,0.0052986275
+cosmx,T_Cell,5880,Nicheformer,0.14785169,0.0055316226
+cosmx,T_Cell,5880,UCE,0.1475323,0.0052122353
+cosmx,T_Cell,5880,BANKSY-0.8,0.078642316,-0.06367775
+cosmx,T_Cell,5880,PCA_plus_0pct_neighbours,0.14229377,-2.6300935e-05
+cosmx,T_Cell,5880,PCA_plus_1pct_neighbours,0.1411184,-0.0012016628
+cosmx,T_Cell,5880,PCA_plus_2pct_neighbours,0.14006425,-0.002255808
+cosmx,T_Cell,5880,PCA_plus_5pct_neighbours,0.13720356,-0.0051164962
+cosmx,T_Cell,5880,PCA_plus_10pct_neighbours,0.13310109,-0.009218982
+cosmx,T_Cell,5880,PCA_plus_20pct_neighbours,0.12560299,-0.016717073
+cosmx,T_Cell,5880,PCA_plus_50pct_neighbours,0.10967704,-0.03264303
+cosmx,Tumour_High,54940,Random_same-type,0.06838174,0.019752057
+cosmx,Tumour_High,54940,Nearest_same-type_on_tissue,0.01866948,-0.029960206
+cosmx,Tumour_High,54940,PCA-HVG,0.050563995,0.0019343079
+cosmx,Tumour_High,54940,scVI,0.048629683,0.0
+cosmx,Tumour_High,54940,scGPT,0.05323347,0.0046037845
+cosmx,Tumour_High,54940,Nicheformer,0.05281361,0.0041839224
+cosmx,Tumour_High,54940,UCE,0.05415535,0.0055256626
+cosmx,Tumour_High,54940,BANKSY-0.8,0.023726003,-0.024903681
+cosmx,Tumour_High,54940,PCA_plus_0pct_neighbours,0.050563995,0.0019343054
+cosmx,Tumour_High,54940,PCA_plus_1pct_neighbours,0.04929215,0.000662463
+cosmx,Tumour_High,54940,PCA_plus_2pct_neighbours,0.04819407,-0.00043561438
+cosmx,Tumour_High,54940,PCA_plus_5pct_neighbours,0.045662116,-0.002967565
+cosmx,Tumour_High,54940,PCA_plus_10pct_neighbours,0.043000393,-0.005629292
+cosmx,Tumour_High,54940,PCA_plus_20pct_neighbours,0.039828483,-0.008801204
+cosmx,Tumour_High,54940,PCA_plus_50pct_neighbours,0.034471817,-0.014157867
+cosmx,Tumour_Low,21364,Random_same-type,0.14400575,0.022102347
+cosmx,Tumour_Low,21364,Nearest_same-type_on_tissue,0.041166674,-0.08073672
+cosmx,Tumour_Low,21364,PCA-HVG,0.124447726,0.0025443216
+cosmx,Tumour_Low,21364,scVI,0.1219034,0.0
+cosmx,Tumour_Low,21364,scGPT,0.13226634,0.010362949
+cosmx,Tumour_Low,21364,Nicheformer,0.13179219,0.009888804
+cosmx,Tumour_Low,21364,UCE,0.13056272,0.008659332
+cosmx,Tumour_Low,21364,BANKSY-0.8,0.059175737,-0.06272766
+cosmx,Tumour_Low,21364,PCA_plus_0pct_neighbours,0.124447726,0.0025443216
+cosmx,Tumour_Low,21364,PCA_plus_1pct_neighbours,0.12143283,-0.00047056904
+cosmx,Tumour_Low,21364,PCA_plus_2pct_neighbours,0.11882956,-0.0030738232
+cosmx,Tumour_Low,21364,PCA_plus_5pct_neighbours,0.113148026,-0.008755366
+cosmx,Tumour_Low,21364,PCA_plus_10pct_neighbours,0.10702237,-0.014881031
+cosmx,Tumour_Low,21364,PCA_plus_20pct_neighbours,0.099872716,-0.022030689
+cosmx,Tumour_Low,21364,PCA_plus_50pct_neighbours,0.087684065,-0.03421933

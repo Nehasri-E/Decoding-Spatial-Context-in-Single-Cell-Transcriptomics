@@ -1,0 +1,46 @@
+section,pair,shared_lookalikes
+Xenium_sec1,PCA-HVG & scVI,0.06344580601608714
+Xenium_sec1,PCA-HVG & GraphST,0.031214315953271777
+Xenium_sec1,PCA-HVG & Novae,0.008242085149715672
+Xenium_sec1,PCA-HVG & CellPLM,0.04648279728601014
+Xenium_sec1,PCA-HVG & Positive control,0.011049897596082334
+Xenium_sec1,scVI & GraphST,0.02318619206169407
+Xenium_sec1,scVI & Novae,0.009834780718314855
+Xenium_sec1,scVI & CellPLM,0.04288607421137542
+Xenium_sec1,scVI & Positive control,0.013767892081145093
+Xenium_sec1,GraphST & Novae,0.0908666003043513
+Xenium_sec1,GraphST & CellPLM,0.014110001258595635
+Xenium_sec1,GraphST & Positive control,0.20361960663165482
+Xenium_sec1,Novae & CellPLM,0.005922836645728212
+Xenium_sec1,Novae & Positive control,0.1285163445806016
+Xenium_sec1,CellPLM & Positive control,0.007103628187965537
+Xenium_sec2,PCA-HVG & scVI,0.07313174923316106
+Xenium_sec2,PCA-HVG & GraphST,0.03450932812303038
+Xenium_sec2,PCA-HVG & Novae,0.008787659145342241
+Xenium_sec2,PCA-HVG & CellPLM,0.05368135215765368
+Xenium_sec2,PCA-HVG & Positive control,0.011491029034833396
+Xenium_sec2,scVI & GraphST,0.02790033194672045
+Xenium_sec2,scVI & Novae,0.011621811840833647
+Xenium_sec2,scVI & CellPLM,0.05003256439346191
+Xenium_sec2,scVI & Positive control,0.01638934409008782
+Xenium_sec2,GraphST & Novae,0.09489736963737973
+Xenium_sec2,GraphST & CellPLM,0.016766460775662843
+Xenium_sec2,GraphST & Positive control,0.2151140804235472
+Xenium_sec2,Novae & CellPLM,0.0070302323627043145
+Xenium_sec2,Novae & Positive control,0.13256491869406278
+Xenium_sec2,CellPLM & Positive control,0.00842577419219295
+Xenium_sec3,PCA-HVG & scVI,0.0961176053843429
+Xenium_sec3,PCA-HVG & GraphST,0.046369110874955724
+Xenium_sec3,PCA-HVG & Novae,0.015159601684575117
+Xenium_sec3,PCA-HVG & CellPLM,0.07225016727673476
+Xenium_sec3,PCA-HVG & Positive control,0.019607194867556185
+Xenium_sec3,scVI & GraphST,0.03972684693194788
+Xenium_sec3,scVI & Novae,0.01815562640217263
+Xenium_sec3,scVI & CellPLM,0.0629299012083284
+Xenium_sec3,scVI & Positive control,0.024547565631518872
+Xenium_sec3,GraphST & Novae,0.12322824418467351
+Xenium_sec3,GraphST & CellPLM,0.025024599519817375
+Xenium_sec3,GraphST & Positive control,0.2491281930176723
+Xenium_sec3,Novae & CellPLM,0.01138505136379738
+Xenium_sec3,Novae & Positive control,0.16970283780060613
+Xenium_sec3,CellPLM & Positive control,0.013708820403825716

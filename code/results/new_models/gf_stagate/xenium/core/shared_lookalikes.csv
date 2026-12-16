@@ -1,0 +1,31 @@
+section,pair,shared_lookalikes
+Xenium_sec1,PCA-HVG & scVI,0.06344580601608714
+Xenium_sec1,PCA-HVG & Geneformer,0.04811725534617101
+Xenium_sec1,PCA-HVG & STAGATE,0.014054508632821887
+Xenium_sec1,PCA-HVG & Positive control,0.011049897596082334
+Xenium_sec1,scVI & Geneformer,0.027859586494124646
+Xenium_sec1,scVI & STAGATE,0.01770043135504983
+Xenium_sec1,scVI & Positive control,0.013767892081145093
+Xenium_sec1,Geneformer & STAGATE,0.008810741541665236
+Xenium_sec1,Geneformer & Positive control,0.006071579766358883
+Xenium_sec1,STAGATE & Positive control,0.14465440108010388
+Xenium_sec2,PCA-HVG & scVI,0.07313174923316106
+Xenium_sec2,PCA-HVG & Geneformer,0.05212246312870288
+Xenium_sec2,PCA-HVG & STAGATE,0.01736102357241901
+Xenium_sec2,PCA-HVG & Positive control,0.011491029034833396
+Xenium_sec2,scVI & Geneformer,0.03172087062481617
+Xenium_sec2,scVI & STAGATE,0.023289844111097104
+Xenium_sec2,scVI & Positive control,0.01638934409008782
+Xenium_sec2,Geneformer & STAGATE,0.010264611958485652
+Xenium_sec2,Geneformer & Positive control,0.006276524223706878
+Xenium_sec2,STAGATE & Positive control,0.1557686247321316
+Xenium_sec3,PCA-HVG & scVI,0.0961176053843429
+Xenium_sec3,PCA-HVG & Geneformer,0.06597630574251191
+Xenium_sec3,PCA-HVG & STAGATE,0.027189357263746213
+Xenium_sec3,PCA-HVG & Positive control,0.019607194867556185
+Xenium_sec3,scVI & Geneformer,0.040090526232927935
+Xenium_sec3,scVI & STAGATE,0.032848427598693275
+Xenium_sec3,scVI & Positive control,0.024547565631518872
+Xenium_sec3,Geneformer & STAGATE,0.015226512378478373
+Xenium_sec3,Geneformer & Positive control,0.010260951706222694
+Xenium_sec3,STAGATE & Positive control,0.18839453693863897

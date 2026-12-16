@@ -1,0 +1,31 @@
+section,pair,shared_lookalikes
+CosMx_sec1,PCA-HVG & scVI,0.07249941150582864
+CosMx_sec1,PCA-HVG & scGPT,0.01448821476455116
+CosMx_sec1,PCA-HVG & scGPT-spatial,0.012362471470826041
+CosMx_sec1,PCA-HVG & Positive control,0.011757601809491643
+CosMx_sec1,scVI & scGPT,0.013416643638633874
+CosMx_sec1,scVI & scGPT-spatial,0.009883631674291505
+CosMx_sec1,scVI & Positive control,0.013882321635092676
+CosMx_sec1,scGPT & scGPT-spatial,0.011986858669286745
+CosMx_sec1,scGPT & Positive control,0.005223781305331245
+CosMx_sec1,scGPT-spatial & Positive control,0.004619935112120933
+CosMx_sec2,PCA-HVG & scVI,0.07971382521074662
+CosMx_sec2,PCA-HVG & scGPT,0.013970153407312067
+CosMx_sec2,PCA-HVG & scGPT-spatial,0.013745202397931377
+CosMx_sec2,PCA-HVG & Positive control,0.01312600735149175
+CosMx_sec2,scVI & scGPT,0.015345369371876487
+CosMx_sec2,scVI & scGPT-spatial,0.011452789276562191
+CosMx_sec2,scVI & Positive control,0.01812015166800014
+CosMx_sec2,scGPT & scGPT-spatial,0.014887350564116835
+CosMx_sec2,scGPT & Positive control,0.005375633399427187
+CosMx_sec2,scGPT-spatial & Positive control,0.004817894041117334
+CosMx_sec3,PCA-HVG & scVI,0.09248524997412276
+CosMx_sec3,PCA-HVG & scGPT,0.01730784712877664
+CosMx_sec3,PCA-HVG & scGPT-spatial,0.019041047050569873
+CosMx_sec3,PCA-HVG & Positive control,0.015880573669622422
+CosMx_sec3,scVI & scGPT,0.017733383937710612
+CosMx_sec3,scVI & scGPT-spatial,0.01576326352229468
+CosMx_sec3,scVI & Positive control,0.021389550196091962
+CosMx_sec3,scGPT & scGPT-spatial,0.015067453334713453
+CosMx_sec3,scGPT & Positive control,0.0068488424248697504
+CosMx_sec3,scGPT-spatial & Positive control,0.0061725839285098165
