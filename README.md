@@ -1,4 +1,4 @@
-# Code: do single-cell foundation models know where a cell lives?
+# Do single-cell foundation models know where a cell lives?
 
 CS690A Project 1, Group 5, IIT Kanpur, 2026.
 
@@ -23,7 +23,7 @@ pip install -r requirements.txt
 python -m pytest tests                                  # 12 tests of the scoring framework, < 5 s
 ```
 
-Everything here runs on a CPU; only the foundation-model embeddings need a GPU (section 4).
+Everything in code section runs on a CPU; only the foundation-model embeddings need a GPU (section 4).
 
 ## 2. Quick check: the report's figures and tables
 
